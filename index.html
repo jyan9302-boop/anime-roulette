@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Roulette — 动漫随机推荐</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Anime Roulette</div>
+      <div class="stats-bar">
+        <div class="stat">🎲 <span id="drawCount">0</span></div>
+        <div class="stat">❤️ <span id="favCount">0</span></div>
+        <div class="stat">🚫 <span id="excludeCount">0</span></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 结果展示 -->
+      <section class="result-section">
+        <div id="resultCard" class="result-card">
+          <div class="empty-state">
+            <div class="empty-icon">🎰</div>
+            <p>点击下方按钮，发现你的下一部动漫</p>
+          </div>
+        </div>
+        <button id="rouletteBtn" class="roulette-btn">
+          <span>🎲</span> 今天看什么
+        </button>
+      </section>
+
+      <!-- 类型筛选 -->
+      <section class="filter-section">
+        <h2>🔍 类型筛选</h2>
+        <div id="genreTags" class="genre-tags"></div>
+      </section>
+
+      <!-- 收藏列表 -->
+      <section class="favorites-section">
+        <h2>❤️ 我的收藏</h2>
+        <div id="favoritesGrid" class="favorites-grid"></div>
+        <div id="noFavorites" class="empty-state-small">还没有收藏作品</div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Anime Roulette — 发现你的下一部最爱动漫 🎬</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
